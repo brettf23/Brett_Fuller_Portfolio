@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brett Fuller's personal portfolio featuring information technology goals and web development projects.">
+  <meta name="theme-color" content="#132333">
+  <title>Brett Fuller | Information Technology Portfolio</title>
+  <link rel="icon" href="assets/portfolio-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Shared navigation stays usable when JavaScript is unavailable. -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" aria-label="Brett Fuller, home">
+        <span class="brand-mark" aria-hidden="true">BF<span>.</span></span>
+        <span class="brand-name">Brett Fuller</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#goals">Goals</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- The introduction uses the same information as the original profile. -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="signal-dot"></span> Personal portfolio</p>
+          <h1 id="hero-title">Brett Fuller<span class="hero-period">.</span></h1>
+          <p class="hero-subtitle">Information Technology student</p>
+          <p class="hero-description">I’m learning how to build useful websites and turn technical ideas into clear, interactive experiences.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">Explore projects <span aria-hidden="true">↗</span></a>
+            <a class="button outline" href="#about">About me</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="assets/network-map.svg" alt="" width="540" height="380">
+          <figcaption>Web development toolkit</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section wrap" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="section-index">01 / Background</p>
+        <h2 id="about-title">About me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>I’m a college student majoring in Information Technology. Web design has given me a way to practice organizing information, styling pages, and making them respond to users.</p>
+          <p>Outside of class, I enjoy fishing, computer gaming, and working out. I’m excited to keep learning about web development and other areas of IT.</p>
+        </div>
+        <aside class="skills-panel" aria-labelledby="skills-title">
+          <h3 id="skills-title">Skills in practice</h3>
+          <ul class="skill-list">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git</li><li>GitHub</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="wrap section">
+        <div class="section-heading">
+          <p class="section-index">02 / Selected work</p>
+          <h2 id="projects-title">Projects</h2>
+          <p class="section-intro">Course projects that put layout, interaction, and problem-solving into practice.</p>
+        </div>
+        <!-- Filters enhance the cards; all projects remain visible without JavaScript. -->
+        <div class="project-filters" role="group" aria-label="Filter projects" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All projects</button>
+          <button type="button" data-filter="website" aria-pressed="false">Websites</button>
+          <button type="button" data-filter="game" aria-pressed="false">Games</button>
+        </div>
+        <p class="sr-only" id="filter-status" role="status"></p>
+        <div class="project-grid">
+          <article class="project-card" data-category="website">
+            <div class="project-art art-coffee" aria-hidden="true">
+              <svg viewBox="0 0 260 145" fill="none">
+                <rect x="45" y="22" width="170" height="104" rx="10" stroke="currentColor" stroke-width="2"/>
+                <path d="M45 43h170M58 33h2m7 0h2m7 0h2" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M105 66h44v18a17 17 0 0 1-17 17h-10a17 17 0 0 1-17-17V66Zm44 4h6a8 8 0 0 1 0 16h-7M99 108h57M115 57c-5-5 5-7 0-12m14 12c-5-5 5-7 0-12" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Website / Responsive design</p>
+              <h3>Northline Coffee Co.</h3>
+              <p>A responsive coffee shop site with a searchable menu, theme switcher, and order preview.</p>
+              <ul class="tag-list" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <details>
+                <summary>Project details</summary>
+                <p>Menu items are generated from JavaScript objects. Visitors can filter the menu and calculate an estimated total.</p>
+              </details>
+              <a class="project-link" href="https://brettf23.github.io/FinalExam_Fuller/" target="_blank" rel="noopener noreferrer">Visit live project <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+            </div>
+          </article>
+          <article class="project-card" data-category="website">
+            <div class="project-art art-planner" aria-hidden="true">
+              <svg viewBox="0 0 260 145" fill="none">
+                <rect x="62" y="22" width="136" height="104" rx="10" stroke="currentColor" stroke-width="2"/>
+                <path d="M62 48h136M85 17v13m90-13v13" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <g stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m78 66 5 5 9-10m-14 28 5 5 9-10m-14 28 5 5 9-10M103 66h71m-71 23h56m-56 23h65"/>
+                </g>
+              </svg>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Website / JavaScript</p>
+              <h3>Course Planner</h3>
+              <p>An interactive planner that adds, completes, and removes courses while tracking progress.</p>
+              <ul class="tag-list" aria-label="Technologies"><li>CSS</li><li>JavaScript</li><li>DOM</li></ul>
+              <details>
+                <summary>Project details</summary>
+                <p>A Course class and an array store course information. The page redraws the cards and completion count after each change.</p>
+              </details>
+            </div>
+          </article>
+          <article class="project-card" data-category="game">
+            <div class="project-art art-orbit" aria-hidden="true">
+              <svg viewBox="0 0 260 145" fill="none">
+                <ellipse cx="130" cy="76" rx="86" ry="30" transform="rotate(-17 130 76)" stroke="currentColor" stroke-opacity=".5" stroke-dasharray="4 5"/>
+                <path d="m130 29 47 23-47 24-47-24 47-23Zm-47 23v42l47 24 47-24V52m-47 24v42" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="m99 45 47 24m-31-32 47 24m-64 7v22l16 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="193" cy="45" r="3" fill="currentColor"/><circle cx="66" cy="98" r="2" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Game / Interactive design</p>
+              <h3>Orbit Mystery Cargo</h3>
+              <p>A space-themed guessing game with randomized prizes, surprises, and a running scoreboard.</p>
+              <ul class="tag-list" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <details>
+                <summary>Project details</summary>
+                <p>Each round chooses a winning box at random. Event listeners reveal the result, lock the choices, and reset the game for another round.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="goals" aria-labelledby="goals-title">
+      <div class="section-heading">
+        <p class="section-index">03 / Next steps</p>
+        <h2 id="goals-title">My goals</h2>
+        <p class="section-intro">I want to build hands-on experience in information technology.</p>
+      </div>
+      <ol class="goals-list">
+        <li><span class="goal-number">01</span><div><h3>Earn CompTIA A+</h3><p>Strengthen my foundation in hardware, software, and troubleshooting.</p></div></li>
+        <li><span class="goal-number">02</span><div><h3>Work toward Network+ and Security+</h3><p>Develop a better understanding of networks and security practices.</p></div></li>
+        <li><span class="goal-number">03</span><div><h3>Gain hands-on IT experience</h3><p>Apply what I’ve learned in a job or internship and keep building my skills.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div>
+          <p class="section-index">04 / Connect</p>
+          <h2 id="contact-title">Find me on GitHub</h2>
+          <p>Explore my GitHub profile and web development work.</p>
+        </div>
+        <a class="button primary" href="https://github.com/brettf23" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Brett Fuller</p>
+      <a href="https://www.nist.gov/information-technology" target="_blank" rel="noopener noreferrer">NIST IT resources <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
